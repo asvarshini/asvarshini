@@ -1,45 +1,82 @@
+# Hi, I'm Varshini A S 👋
 
-### 👀 Profile Visitors
+### Computer Science Engineering Student | Python | Software Development | Data & AI
 
-![Profile Views](https://komarev.com/ghpvc/?username=asvarshini&color=blue)
+I'm a Computer Science Engineering student interested in building practical applications and exploring how software, data, and AI can solve real-world problems.
 
-👋 Hi, I'm Varshini A S
+Over the past few years, I've worked on projects involving Python development, full-stack applications, data analytics, business intelligence, and machine learning. I'm continuously improving my problem-solving skills and strengthening my software engineering fundamentals.
 
-📊 Data science| Python • SQL • Power BI • Streamlit | Turning Data into Business Insights
+### 👩‍💻 About Me
 
-🚀 About Me
-- 🎓 Computer Science Engineering Student (3rd Year)
-- 🏛️ IIT Roorkee Data Science & AI Program (1.5 years)
-- 🌟 GSSoC 2026 Contributor
-- 💼 Open for internships & freelance work
+- 🎓 B.Tech Computer Science Engineering student — Expected 2028
+- 🐍 Interested in Python development and software engineering
+- 📊 Hands-on experience with data analytics and business intelligence
+- 🤖 Exploring machine learning and AI-powered applications
+- 🌱 Currently learning DSA, OOP, DBMS, and software development practices
+- 🌟 GirlScript Summer of Code (GSSoC) 2026 Contributor
+- 🏛️ Completed the IIT Roorkee Data Science & AI Program
 
-📌 Areas of Interest
-📊 Data Analytics | 📈 Business Intelligence | 🤖 Machine Learning | 📉 Data Visualization | 🏢 KPI Analysis|AI
+### 🛠️ Technologies & Tools
 
-💻 Tech Stack
-Python | SQL | MySQL | Pandas | NumPy | Matplotlib | Plotly | Streamlit | Power BI | DAX | Excel | Git | GitHub|DSA
+**Languages:** Python, JavaScript, SQL
 
-🌐 Portfolio
-👉 **[View My Portfolio](https://asvarshini.github.io/)**
+**Development:** React, FastAPI, REST APIs, SQLite, Streamlit
 
-🚀 Live Projects
+**Data & Analytics:** Pandas, NumPy, Power BI, DAX, Tableau, Excel, Plotly
 
-| Project | Description | Link |
-|---------|-------------|------|
-| 📊 Olist E-Commerce Dashboard | Interactive BI dashboard analyzing 100K+ orders with SQL + Python | [Live Demo](https://olist-business-analysis-suite-bzbtyhtszhgf2gjsdcbdwq.streamlit.app/) |
-| 🤖 OrbitDesk AI Support Agent | LLM-powered support agent with intelligent ticket routing | [Live Demo](https://orbitdesk-support-agent-hsmgzuh6c4y5w9y5h6exk7.streamlit.app/) |
+**AI & Machine Learning:** scikit-learn, RAG, Semantic Search, Sentence Transformers
 
-💼 Featured Projects
+**Tools:** Git, GitHub, VS Code
 
-| Project | Tech | Link |
-|---------|------|------|
-| 📈 Motorola Sales Dashboard | Power BI, DAX, Data Modeling | [View Project](https://github.com/asvarshini/Power-BI) |
-| 🛣️ SafeRoute | Safety-focused routing application | [View Project](https://github.com/asvarshini/SafeRoute) |
+### 🚀 Selected Projects
 
-🌐 Connect With Me
+**1. SafeRoute — Travel Decision Intelligence Platform**
 
-📧 **Email:** asvarshini84@gmail.com or varshinias32@gmail.com
+A full-stack travel decision-support application combining travel information, weather, news, and available safety-related review evidence.
 
-💻 **GitHub:** [asvarshini](https://github.com/asvarshini)
+Tech: React, Vite, JavaScript, Python, FastAPI, SQLite, external APIs.
 
-🔗 **LinkedIn:** [varshini-as](https://www.linkedin.com/in/varshini-as)
+[View Repository](https://github.com/asvarshini/SafeRoute)
+
+**2. OrbitDesk — AI Support Agent**
+
+An AI-powered support-agent prototype that uses retrieval-augmented generation and semantic search to retrieve relevant information and generate responses.
+
+Tech: Python, RAG, Sentence Transformers, Groq, Streamlit.
+
+[Live Demo](https://orbitdesk-support-agent-hsmgzuh6c4y5w9y5h6exk7.streamlit.app/)
+
+**3. Olist E-Commerce Business Analysis**
+
+An interactive analytics dashboard exploring more than 100,000 e-commerce records to understand business performance, customer trends, and key metrics.
+
+Tech: Python, SQL, Streamlit, Plotly.
+
+[Live Dashboard](https://olist-business-analysis-suite-bzbtyhtszhgf2gjsdcbdwq.streamlit.app/)
+
+**4. Motorola Sales Dashboard**
+
+A Power BI project using DAX measures and visualizations to explore sales performance and business metrics.
+
+Tech: Power BI, DAX, Excel.
+
+[View Repository](https://github.com/asvarshini/Power-BI)
+
+### 📚 Currently Focusing On
+
+- Improving DSA and problem-solving.
+- Strengthening core computer science concepts.
+- Writing cleaner, more maintainable Python code.
+- Learning software testing and development best practices.
+- Contributing to open-source projects.
+
+### 🌐 Find Me Online
+
+- **Portfolio:** https://asvarshini.github.io/
+- **GitHub:** https://github.com/asvarshini
+- **LinkedIn:** https://www.linkedin.com/in/varshini-as
+- **Email:** asvarshini84@gmail.com
+
+---
+
+*Always learning, building, and improving — one project at a time.*
