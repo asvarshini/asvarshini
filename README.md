@@ -83,11 +83,7 @@ class Varshini:
 
 </div>
 
-## 🌌 3D Contribution Graph
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/asvarshini/asvarshini/main/profile-3d-contrib/profile-night-rainbow.svg" width="95%" alt="3D contribution graph" />
 
 </div>
 
