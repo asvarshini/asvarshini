@@ -75,6 +75,21 @@ class Varshini:
 - **IIT Roorkee:** Data Science & AI Program — completed 1.5-year program (2024–2025)
 - **Deloitte (Forage):** Data Analytics Virtual Experience Program (2025)
 
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=asvarshini&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asvarshini&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=asvarshini&theme=tokyonight&hide_border=true" />
+
+</div>
+
+
 ## 🐍 Contribution Activity
 
 <div align="center">
@@ -90,6 +105,9 @@ class Varshini:
 ---
 
 <div align="center">
+
+
+
 
 ## 🌐 Connect With Me
 
